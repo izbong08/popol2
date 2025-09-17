@@ -1,0 +1,210 @@
+@import url('./reset.css');
+
+@font-face {
+    font-family: TuskerGrotesk-3500Medium;
+    src: url(../fonts/TuskerGrotesk-3500Medium.woff2);
+}
+@font-face {
+    font-family: TuskerGrotesk-4800Super;
+    src: url(../fonts/TuskerGrotesk-4800Super.woff2);
+}
+@font-face {
+    font-family: GowunDodum-Regular;
+    src: url(../fonts/GowunDodum-Regular.ttf);
+}
+
+.flex{display: flex;}
+.content_b{justify-content: space-between;}
+.align_c{align-items: center;}
+
+.c_orange{color: #D3450D;}
+.c_txt{color: #E7D7CF;}
+.c_tit{color: #10C870;}
+.font_Medium{font-family: 'TuskerGrotesk-3500Medium';}
+.font_super{font-family: 'TuskerGrotesk-4800Super';}
+.font_gowun{font-family: 'GowunDodum-Regular';}
+
+body{
+    background-color:#1D1D1B;
+}
+.slidebar{
+    position: fixed;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 25%;
+    margin-left: 4vw;
+    justify-content: space-between;
+    flex-direction: column;  
+    padding: 20px;  
+    h1{        
+        a{
+            display: block;        
+        }
+    }
+    nav{
+        ul{
+            &.pc_menu{
+                li{
+                    &:hover a{
+                        color: #D3450D;
+                    }
+                    &.on{
+                        color: #D3450D;
+                    }
+                    a{
+                        display: block;                        
+                        line-height: 1.6;
+                    }
+                }
+            }
+        }
+    }
+    .pc_menu_contact{  
+        margin: 30px 0;              
+        a{
+            display: block;
+            padding-left: 20px;     
+            font-weight: 700;  
+            &:hover{
+                color: #D3450D;
+            }     
+        }
+    }
+    .madeby{
+        font-weight: 700;
+        padding: 50px 0;
+    }
+}
+
+section{
+  height: 100%;  
+}
+h1,h2,h3{
+    font-family: 'GowunDodum-Regular' ,'TuskerGrotesk-3500Medium' ;
+}
+// section1-----------------------------------
+#sec1{
+    .desc{
+        position: relative;
+        overflow: hidden;
+        height: 82px;
+        .sec1_desclist{            
+            position: absolute;
+            top: 0;
+            left: 0;
+            .sec1_desc{   
+                height: 82px;             
+            }
+        }
+    }
+}
+// section2-----------------------------------
+
+// section3-----------------------------------
+#sec3{
+    position: relative;       
+    img{                
+        margin: 20px;
+    }    
+    p{
+        font-size: 34px;
+        font-weight: 700;        
+    }          
+    .skill-icons{
+        margin-top: 10px;
+        padding: 40px;         
+    }
+    .graphic{
+        padding: 40px;
+    }
+}
+// section4-----------------------------------
+
+#sec4{
+    height: auto;
+    .sec4_box{
+        a{
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            margin: 50px 0;   
+            box-sizing: border-box;          
+            &:hover figure{
+                border: 1px solid #D3450D;
+                border-radius: 10px;
+            }            
+            figure{                
+            width: 400px;    
+            border: 1px solid transparent;        
+            img{
+                width: 100%;
+                }
+            }
+            .sec4_desc{
+                a{
+                    font-size: 16px;
+                    color: #D3450D;
+                }
+                span{
+                    color: #D3450D;
+                    font-weight: 700;
+                }
+            }
+        }        
+    }
+    
+}
+
+// section5----------------------------
+#sec5{
+    // margin-top: 20px;
+    .inner{        
+        .design-box{            
+            padding: 20px;  
+            ul{
+                display: flex;
+                flex-wrap: wrap;
+                li{                                                   
+                    a{                                                
+                        position: relative;
+                        display: block;
+                        width:500px;                        
+                        padding: 10px;                        
+                        &:hover img{                            
+                            opacity: 0.1;
+                        }
+                        &:hover::before{
+                            opacity: 1;
+                        }                          
+                        &::before{                            
+                            color: #fff;
+                            position: absolute;
+                            top: 50%;
+                            left: 50%;
+                            transform: translate(-50%,-50%);
+                            opacity: 0;
+                        }
+                        &.banner::before{
+                            content: "배너 디자인";
+                        }                    
+                        &.event::before{
+                            content: "이벤트 페이지";
+                        }                    
+                        &.detail::before{
+                            content: "디테일 페이지";
+                        }                    
+                        &.sns::before{
+                            content: "SNS 페이지";
+                        }                    
+                        img{                    
+                            width: 100%;  
+                            transition: .5s;                                                      
+                        }
+                    }
+                }
+            }                
+            
+        }
+    }
+}

@@ -1,0 +1,207 @@
+@charset "UTF-8";
+@import url("./reset.css");
+@font-face {
+  font-family: TuskerGrotesk-3500Medium;
+  src: url(../fonts/TuskerGrotesk-3500Medium.woff2);
+}
+@font-face {
+  font-family: TuskerGrotesk-4800Super;
+  src: url(../fonts/TuskerGrotesk-4800Super.woff2);
+}
+@font-face {
+  font-family: GowunDodum-Regular;
+  src: url(../fonts/GowunDodum-Regular.ttf);
+}
+.flex {
+  display: flex;
+}
+
+.content_b {
+  justify-content: space-between;
+}
+
+.align_c {
+  align-items: center;
+}
+
+.c_orange {
+  color: #D3450D;
+}
+
+.c_txt {
+  color: #E7D7CF;
+}
+
+.c_tit {
+  color: #10C870;
+}
+
+.font_Medium {
+  font-family: "TuskerGrotesk-3500Medium";
+}
+
+.font_super {
+  font-family: "TuskerGrotesk-4800Super";
+}
+
+.font_gowun {
+  font-family: "GowunDodum-Regular";
+}
+
+body {
+  background-color: #1D1D1B;
+}
+
+.slidebar {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 25%;
+  margin-left: 4vw;
+  justify-content: space-between;
+  flex-direction: column;
+  padding: 20px;
+}
+.slidebar h1 a {
+  display: block;
+}
+.slidebar nav ul.pc_menu li:hover a {
+  color: #D3450D;
+}
+.slidebar nav ul.pc_menu li.on {
+  color: #D3450D;
+}
+.slidebar nav ul.pc_menu li a {
+  display: block;
+  line-height: 1.6;
+}
+.slidebar .pc_menu_contact {
+  margin: 30px 0;
+}
+.slidebar .pc_menu_contact a {
+  display: block;
+  padding-left: 20px;
+  font-weight: 700;
+}
+.slidebar .pc_menu_contact a:hover {
+  color: #D3450D;
+}
+.slidebar .madeby {
+  font-weight: 700;
+  padding: 50px 0;
+}
+
+section {
+  height: 100%;
+}
+
+h1, h2, h3 {
+  font-family: "GowunDodum-Regular", "TuskerGrotesk-3500Medium";
+}
+
+#sec1 .desc {
+  position: relative;
+  overflow: hidden;
+  height: 82px;
+}
+#sec1 .desc .sec1_desclist {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+#sec1 .desc .sec1_desclist .sec1_desc {
+  height: 82px;
+}
+
+#sec3 {
+  position: relative;
+}
+#sec3 img {
+  margin: 20px;
+}
+#sec3 p {
+  font-size: 34px;
+  font-weight: 700;
+}
+#sec3 .skill-icons {
+  margin-top: 10px;
+  padding: 40px;
+}
+#sec3 .graphic {
+  padding: 40px;
+}
+
+#sec4 {
+  height: auto;
+}
+#sec4 .sec4_box a {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 50px 0;
+  box-sizing: border-box;
+}
+#sec4 .sec4_box a:hover figure {
+  border: 1px solid #D3450D;
+  border-radius: 10px;
+}
+#sec4 .sec4_box a figure {
+  width: 400px;
+  border: 1px solid transparent;
+}
+#sec4 .sec4_box a figure img {
+  width: 100%;
+}
+#sec4 .sec4_box a .sec4_desc a {
+  font-size: 16px;
+  color: #D3450D;
+}
+#sec4 .sec4_box a .sec4_desc span {
+  color: #D3450D;
+  font-weight: 700;
+}
+
+#sec5 .inner .design-box {
+  padding: 20px;
+}
+#sec5 .inner .design-box ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+#sec5 .inner .design-box ul li a {
+  position: relative;
+  display: block;
+  width: 500px;
+  padding: 10px;
+}
+#sec5 .inner .design-box ul li a:hover img {
+  opacity: 0.1;
+}
+#sec5 .inner .design-box ul li a:hover::before {
+  opacity: 1;
+}
+#sec5 .inner .design-box ul li a::before {
+  color: #fff;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+}
+#sec5 .inner .design-box ul li a.banner::before {
+  content: "배너 디자인";
+}
+#sec5 .inner .design-box ul li a.event::before {
+  content: "이벤트 페이지";
+}
+#sec5 .inner .design-box ul li a.detail::before {
+  content: "디테일 페이지";
+}
+#sec5 .inner .design-box ul li a.sns::before {
+  content: "SNS 페이지";
+}
+#sec5 .inner .design-box ul li a img {
+  width: 100%;
+  transition: 0.5s;
+}/*# sourceMappingURL=common.css.map */

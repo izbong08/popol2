@@ -1,0 +1,426 @@
+
+
+// mobile---------------------------------------
+
+@media(max-width: 1023px){
+    .slidebar{
+        display: none;
+    }
+    section{
+        width: 100%;
+        margin-top: 50px;
+        padding: 60px 20px;
+        h2{                
+            font-size: 92px;                
+            margin: 0 auto;
+            font-weight: 800;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #E7D7CF;                
+        }
+        h3{
+            font-size: 30px;
+            padding: 20px 0;                                      
+        }
+        p{
+            line-height: 1.6;
+        }
+    }
+    p{
+       color: #E7D7CF; 
+       font-family: 'GowunDodum-Regular';
+       font-size: 18px;
+    }
+// // header------------------------------------
+header{    
+    z-index: 999;
+    background-color: #1D1D1B;           
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 64px;
+    .header_inner{              
+        padding: 20px;
+        width: calc(100% - 40px);
+        margin: 0 auto;         
+        h1{
+            &.name{
+                font-size: 24px;
+                font-weight: 800;
+                transition: .35s;                        
+                &:hover{
+                    color: #D3450D;
+                }
+            }        
+            } 
+            a{                        
+                &.menu{                
+                    font-size: 22px;                            
+                    &:hover{
+                        color: #D3450D;
+                    }
+                }           
+            }    
+    }
+    
+    nav{   
+        z-index: 9999;
+        display: none;  
+        height: 100vh;
+        background: #000;   
+        width: 100%;   
+        position: fixed;       
+        top: 0;     
+        .mobile_menu{                        
+            width: calc(100% - 40px);
+            margin: 0 auto;         
+        .mobile_menu_header{
+                padding: 20px;
+                h1{
+                    font-size: 24px;
+                    font-weight: 800;
+                }
+                .btn{
+                    z-index: 999;
+                    width: 24px;
+                    height: 24px;                            
+                    right: 0;
+                    align-self: center;
+                    position: relative;
+                    cursor: pointer;        
+                    span{
+                        display: block;
+                        width: 100%;
+                        height: 2px;                        
+                        background: #E7D7CF;
+                        position: absolute;
+                        left: 0;
+                        transition: .3s;
+                        &:nth-child(1){top: 0; transform: rotate(45deg) translate(7px,10px);}
+                        &:nth-child(2){top: 24px; transform: rotate(-45deg) translate(7px,-10px);}
+                    }
+                }
+            }
+            .mobile_menu_gnb{
+                margin-top: 45px;
+                ul{
+                    li{
+                        font-weight: 500;
+                        &:hover a{
+                            color: #D3450D;
+                        }
+                        a{
+                            display: block;
+                            font-size: 45px;
+                            text-align: center;
+                            padding-bottom: 40px;
+                        }
+                    }
+                }                
+            }
+            .mobile_menu_contact{
+                margin-top: 20px;
+                justify-content: center;                
+                a{
+                    display: block;
+                    padding: 0 20px;
+                    font-weight: 500;
+                    font-size: 20px;
+                    &:hover{
+                        color: #D3450D;
+                    }
+                }
+            }
+            .mobile_menu_txt{
+                margin-top: 50px;
+                text-align: center;
+                p{                                        
+                    font-size: 20vw;
+                    color: #10C870;
+                    font-weight: 800;
+                    text-transform: uppercase;                    
+                }                
+            }
+        }
+    }   
+    
+    }   
+    // section1---------------------------------
+    #sec1{        
+        margin-top: 64px;        
+        .sec1_inner{
+            width: calc(100% - 40px);
+            margin: 0 auto;                                             
+            .sec1_desc{                                                             
+                p{
+                    line-height: 1.6;
+                }
+            }
+        }
+        
+}
+
+// section2---------------------------------
+#sec2{
+    min-width: 760px;    
+    .sec2_inner{
+        width: calc(100% - 40px);
+        margin: 0 auto;                                         
+        .logo_img {            
+            margin: 45px 0px;
+            .response{
+                h3{
+                    img{
+                        width: 40px;
+                        margin-right: 20px;
+                    }
+                }
+            }
+            .web{
+                h3{
+                    img{
+                        width: 40px;
+                    }
+                }
+            }            
+            .web{
+                margin-top: 40px;
+            }
+            ul{
+                flex-wrap: wrap;
+                .only_web{
+                    flex-wrap: wrap;
+                }
+                li{                                      
+                    &:hover a figure{
+                        border: 3px solid #D3450D;
+                    }   
+                    &:hover .logo_desc p{
+                        color: #D3450D;
+                    }   
+                    a{         
+                        display: block;
+                        padding: 20px;               
+                        figure{                                                        
+                            width: 180px;
+                            height: 60px;                            
+                            text-align: center;
+                            overflow: hidden;
+                            border-radius: 10px;
+                            box-sizing: border-box;
+                            border: 3px solid transparent; 
+                            position: relative;                                                              
+                            &.maserati, &.yes24{
+                                background: inherit;
+                            }
+                            img{
+                                width: 120px;                                
+                                object-fit: cover;
+                            }
+                        }
+                        .logo_desc{
+                            margin-top: 10px;                            
+                            color: #E7D7CF;
+                            text-align: center;
+                            font-family: 'TuskerGrotesk-3500Medium' ,'GowunDodum-Regular';                            
+                        }
+                    }
+                }
+            }
+        }
+}
+}
+// section3---------------------------------
+#sec3{    
+    .sec3_inner{
+        width: calc(100% - 40px);
+        margin: 0 auto;                                                         
+    }
+}
+// section4--------------------------------
+
+}
+// pc---------------------------------------
+@media(min-width: 1024px) {
+// header------------------------------------
+    header{
+        display: none;
+    }
+
+.contents_wrap{    
+    height: 100vh;
+}
+// sliderbar--------------------------------
+.slidebar{
+    position: fixed;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 25%;
+    margin-left: 4vw;
+    justify-content: space-between;
+    flex-direction: column;  
+    padding: 20px;  
+    h1{        
+        a{
+            display: block;        
+        }
+    }
+    nav{
+        ul{
+            &.pc_menu{
+                li{
+                    &:hover a{
+                        color: #D3450D;
+                    }
+                    &.on{
+                        color: #D3450D;
+                    }
+                    a{
+                        display: block;
+                        font-size: 70px;
+                        line-height: 1.6;
+                    }
+                }
+            }
+        }
+    }
+    .pc_menu_contact{  
+        margin: 30px 0;              
+        a{
+            display: block;
+            padding-left: 20px;     
+            font-weight: 700;  
+            &:hover{
+                color: #D3450D;
+            }     
+        }
+    }
+}
+
+// section1-----------------------------------
+.section_wrap{    
+    width: 75%;
+    // position: absolute;
+    position: relative;
+    left: 25%;    
+    height: 100vh;
+}
+section{    
+  height: 100vh;  
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+}
+.inner{
+    width: calc(100% - 40px);
+    margin: 0 auto;                       
+}
+ h2{           
+     margin: 0 auto;
+     font-weight: 800;
+     padding-bottom: 40px;
+     border-bottom: 1px solid #E7D7CF;                
+     font-size: 170px;                
+        }
+h3{
+    font-size: 34px;
+    padding: 20px 0;                                      
+}  
+p{
+    font-size: 20px;
+    line-height: 1.6;
+    color: #E7D7CF;
+}      
+// section2-----------------------------------
+#sec2{        
+    .sec2_inner{                
+        .logo_img {
+            margin-top: 45px;
+            .response{
+                h3{
+                    img{
+                        width: 40px;
+                        margin-right: 20px;
+                    }
+                }
+            }
+            .web{
+                h3{
+                    img{
+                        width: 40px;
+                    }
+                }
+            }
+            h3{               
+                padding: 10px;
+            }
+            .web{
+                margin-top: 40px;
+            }
+            ul{
+                flex-wrap: wrap;
+                .only_web{
+                    flex-wrap: wrap;
+                }
+                li{                                    
+                    &:hover a figure{
+                        border: 3px solid #D3450D;
+                    }   
+                    &:hover .logo_desc p{
+                        color: #D3450D;
+                    }   
+                    a{         
+                        display: block;
+                        padding: 20px;               
+                        figure{                                                        
+                            width: 180px;
+                            height: 60px;                            
+                            text-align: center;
+                            overflow: hidden;
+                            border-radius: 10px;
+                            box-sizing: border-box;
+                            border: 3px solid transparent;
+                                                  
+                            &.maserati, &.yes24{
+                                background: inherit;
+                            }
+                            img{
+                                width: 120px;                                
+                                object-fit: cover;
+                            }
+                        }
+                        .logo_desc{
+                            margin-top: 10px;                            
+                            color: #E7D7CF;
+                            text-align: center;
+                            font-family: 'TuskerGrotesk-3500Medium' ,'GowunDodum-Regular';
+                            p{
+                                font-size: 18px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+}
+}
+// section3-----------------------------------
+
+// section4----------------------------------
+#sec4{
+    height: auto;
+    .sec4_box{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        margin: 50px 0;
+    }
+    figure{
+            width: 400px;
+            img{
+                width: 100%;
+            }
+        }    
+}
+}

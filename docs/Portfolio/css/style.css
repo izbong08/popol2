@@ -1,0 +1,364 @@
+@media (max-width: 1023px) {
+  .slidebar {
+    display: none;
+  }
+  section {
+    width: 100%;
+    margin-top: 50px;
+    padding: 60px 20px;
+  }
+  section h2 {
+    font-size: 92px;
+    margin: 0 auto;
+    font-weight: 800;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #E7D7CF;
+  }
+  section h3 {
+    font-size: 30px;
+    padding: 20px 0;
+  }
+  section p {
+    line-height: 1.6;
+  }
+  p {
+    color: #E7D7CF;
+    font-family: "GowunDodum-Regular";
+    font-size: 18px;
+  }
+  header {
+    z-index: 999;
+    background-color: #1D1D1B;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 64px;
+  }
+  header .header_inner {
+    padding: 20px;
+    width: calc(100% - 40px);
+    margin: 0 auto;
+  }
+  header .header_inner h1.name {
+    font-size: 24px;
+    font-weight: 800;
+    transition: 0.35s;
+  }
+  header .header_inner h1.name:hover {
+    color: #D3450D;
+  }
+  header .header_inner a.menu {
+    font-size: 22px;
+  }
+  header .header_inner a.menu:hover {
+    color: #D3450D;
+  }
+  header nav {
+    z-index: 9999;
+    display: none;
+    height: 100vh;
+    background: #000;
+    width: 100%;
+    position: fixed;
+    top: 0;
+  }
+  header nav .mobile_menu {
+    width: calc(100% - 40px);
+    margin: 0 auto;
+  }
+  header nav .mobile_menu .mobile_menu_header {
+    padding: 20px;
+  }
+  header nav .mobile_menu .mobile_menu_header h1 {
+    font-size: 24px;
+    font-weight: 800;
+  }
+  header nav .mobile_menu .mobile_menu_header .btn {
+    z-index: 999;
+    width: 24px;
+    height: 24px;
+    right: 0;
+    align-self: center;
+    position: relative;
+    cursor: pointer;
+  }
+  header nav .mobile_menu .mobile_menu_header .btn span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: #E7D7CF;
+    position: absolute;
+    left: 0;
+    transition: 0.3s;
+  }
+  header nav .mobile_menu .mobile_menu_header .btn span:nth-child(1) {
+    top: 0;
+    transform: rotate(45deg) translate(7px, 10px);
+  }
+  header nav .mobile_menu .mobile_menu_header .btn span:nth-child(2) {
+    top: 24px;
+    transform: rotate(-45deg) translate(7px, -10px);
+  }
+  header nav .mobile_menu .mobile_menu_gnb {
+    margin-top: 45px;
+  }
+  header nav .mobile_menu .mobile_menu_gnb ul li {
+    font-weight: 500;
+  }
+  header nav .mobile_menu .mobile_menu_gnb ul li:hover a {
+    color: #D3450D;
+  }
+  header nav .mobile_menu .mobile_menu_gnb ul li a {
+    display: block;
+    font-size: 45px;
+    text-align: center;
+    padding-bottom: 40px;
+  }
+  header nav .mobile_menu .mobile_menu_contact {
+    margin-top: 20px;
+    justify-content: center;
+  }
+  header nav .mobile_menu .mobile_menu_contact a {
+    display: block;
+    padding: 0 20px;
+    font-weight: 500;
+    font-size: 20px;
+  }
+  header nav .mobile_menu .mobile_menu_contact a:hover {
+    color: #D3450D;
+  }
+  header nav .mobile_menu .mobile_menu_txt {
+    margin-top: 50px;
+    text-align: center;
+  }
+  header nav .mobile_menu .mobile_menu_txt p {
+    font-size: 20vw;
+    color: #10C870;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+  #sec1 {
+    margin-top: 64px;
+  }
+  #sec1 .sec1_inner {
+    width: calc(100% - 40px);
+    margin: 0 auto;
+  }
+  #sec1 .sec1_inner .sec1_desc p {
+    line-height: 1.6;
+  }
+  #sec2 {
+    min-width: 760px;
+  }
+  #sec2 .sec2_inner {
+    width: calc(100% - 40px);
+    margin: 0 auto;
+  }
+  #sec2 .sec2_inner .logo_img {
+    margin: 45px 0px;
+  }
+  #sec2 .sec2_inner .logo_img .response h3 img {
+    width: 40px;
+    margin-right: 20px;
+  }
+  #sec2 .sec2_inner .logo_img .web h3 img {
+    width: 40px;
+  }
+  #sec2 .sec2_inner .logo_img .web {
+    margin-top: 40px;
+  }
+  #sec2 .sec2_inner .logo_img ul {
+    flex-wrap: wrap;
+  }
+  #sec2 .sec2_inner .logo_img ul .only_web {
+    flex-wrap: wrap;
+  }
+  #sec2 .sec2_inner .logo_img ul li:hover a figure {
+    border: 3px solid #D3450D;
+  }
+  #sec2 .sec2_inner .logo_img ul li:hover .logo_desc p {
+    color: #D3450D;
+  }
+  #sec2 .sec2_inner .logo_img ul li a {
+    display: block;
+    padding: 20px;
+  }
+  #sec2 .sec2_inner .logo_img ul li a figure {
+    width: 180px;
+    height: 60px;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 10px;
+    box-sizing: border-box;
+    border: 3px solid transparent;
+    position: relative;
+  }
+  #sec2 .sec2_inner .logo_img ul li a figure.maserati, #sec2 .sec2_inner .logo_img ul li a figure.yes24 {
+    background: inherit;
+  }
+  #sec2 .sec2_inner .logo_img ul li a figure img {
+    width: 120px;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  #sec2 .sec2_inner .logo_img ul li a .logo_desc {
+    margin-top: 10px;
+    color: #E7D7CF;
+    text-align: center;
+    font-family: "TuskerGrotesk-3500Medium", "GowunDodum-Regular";
+  }
+  #sec3 .sec3_inner {
+    width: calc(100% - 40px);
+    margin: 0 auto;
+  }
+}
+@media (min-width: 1024px) {
+  header {
+    display: none;
+  }
+  .contents_wrap {
+    height: 100vh;
+  }
+  .slidebar {
+    position: fixed;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 25%;
+    margin-left: 4vw;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 20px;
+  }
+  .slidebar h1 a {
+    display: block;
+  }
+  .slidebar nav ul.pc_menu li:hover a {
+    color: #D3450D;
+  }
+  .slidebar nav ul.pc_menu li.on {
+    color: #D3450D;
+  }
+  .slidebar nav ul.pc_menu li a {
+    display: block;
+    font-size: 70px;
+    line-height: 1.6;
+  }
+  .slidebar .pc_menu_contact {
+    margin: 30px 0;
+  }
+  .slidebar .pc_menu_contact a {
+    display: block;
+    padding-left: 20px;
+    font-weight: 700;
+  }
+  .slidebar .pc_menu_contact a:hover {
+    color: #D3450D;
+  }
+  .section_wrap {
+    width: 75%;
+    position: relative;
+    left: 25%;
+    height: 100vh;
+  }
+  section {
+    height: 100vh;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+  }
+  .inner {
+    width: calc(100% - 40px);
+    margin: 0 auto;
+  }
+  h2 {
+    margin: 0 auto;
+    font-weight: 800;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #E7D7CF;
+    font-size: 170px;
+  }
+  h3 {
+    font-size: 34px;
+    padding: 20px 0;
+  }
+  p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #E7D7CF;
+  }
+  #sec2 .sec2_inner .logo_img {
+    margin-top: 45px;
+  }
+  #sec2 .sec2_inner .logo_img .response h3 img {
+    width: 40px;
+    margin-right: 20px;
+  }
+  #sec2 .sec2_inner .logo_img .web h3 img {
+    width: 40px;
+  }
+  #sec2 .sec2_inner .logo_img h3 {
+    padding: 10px;
+  }
+  #sec2 .sec2_inner .logo_img .web {
+    margin-top: 40px;
+  }
+  #sec2 .sec2_inner .logo_img ul {
+    flex-wrap: wrap;
+  }
+  #sec2 .sec2_inner .logo_img ul .only_web {
+    flex-wrap: wrap;
+  }
+  #sec2 .sec2_inner .logo_img ul li:hover a figure {
+    border: 3px solid #D3450D;
+  }
+  #sec2 .sec2_inner .logo_img ul li:hover .logo_desc p {
+    color: #D3450D;
+  }
+  #sec2 .sec2_inner .logo_img ul li a {
+    display: block;
+    padding: 20px;
+  }
+  #sec2 .sec2_inner .logo_img ul li a figure {
+    width: 180px;
+    height: 60px;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 10px;
+    box-sizing: border-box;
+    border: 3px solid transparent;
+  }
+  #sec2 .sec2_inner .logo_img ul li a figure.maserati, #sec2 .sec2_inner .logo_img ul li a figure.yes24 {
+    background: inherit;
+  }
+  #sec2 .sec2_inner .logo_img ul li a figure img {
+    width: 120px;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  #sec2 .sec2_inner .logo_img ul li a .logo_desc {
+    margin-top: 10px;
+    color: #E7D7CF;
+    text-align: center;
+    font-family: "TuskerGrotesk-3500Medium", "GowunDodum-Regular";
+  }
+  #sec2 .sec2_inner .logo_img ul li a .logo_desc p {
+    font-size: 18px;
+  }
+  #sec4 {
+    height: auto;
+  }
+  #sec4 .sec4_box {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 50px 0;
+  }
+  #sec4 figure {
+    width: 400px;
+  }
+  #sec4 figure img {
+    width: 100%;
+  }
+}/*# sourceMappingURL=style.css.map */
